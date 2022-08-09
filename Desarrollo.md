@@ -1,4 +1,5 @@
 Lo primero que realizamos fue agregar los elementos que vamos a utilizar, los cuales son:
+
 PC
 Laptop
 Smartphone
