@@ -11,6 +11,8 @@ Server
 De esta manera creamos la topología de nuestra red. 
  
 
+IMAGEN
+
 
 Como siguiente paso realizaremos las conexiones, empleando el cable de cobre para conectar la PC con el Wireless Router WRT300N mediante los puertos Ethernet de ambos dispositivos, con el mismo tipo de cable conectamos el router con el cable modem, pero esta vez la conexión en el Wireless Router será en el puerto de internet; seguido de esto usamos un cable coaxial para conectar el cable modem con la nube y por último conectamos la nube con el servidor con otro cable de cobre. Finalmente quedando la conexión de la siguiente manera. 
 
