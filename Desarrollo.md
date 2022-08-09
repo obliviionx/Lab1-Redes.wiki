@@ -36,3 +36,27 @@ Luego pasamos al apartado de “config” y activamos en el Ethernet6 “Provide
 
 ![image](https://user-images.githubusercontent.com/87861344/183540728-b114de39-2ab7-4d71-a577-787ebb76a8da.png)
 
+Luego especificamos el puerto de origen y el puerto de destino en el apartado de “cable”.
+
+![image](https://user-images.githubusercontent.com/87861344/183542610-58c864d4-f579-4588-ad32-fd870f617a0d.png)
+
+Con esto finalizamos la configuración de la nube. 
+
+Procedemos a configurar el servidor, en este, activamos el DHCP, renombramos el “Pool Name”, agregamos en default gateway y DNS Server la misma dirección de DNS que pusimos en el DNS del router; como dirección IP de inicio ponemos la misma de DNS pero finalizando con un “1”.
+
+![image](https://user-images.githubusercontent.com/87861344/183542657-2cb9b635-a736-4490-a38d-974ffef9e084.png)
+
+Agregamos la configuración DNS del servidor para facilitar la conexión de la familia Pérez.
+
+![image](https://user-images.githubusercontent.com/87861344/183542693-35d51c2e-f16d-4605-93f5-c92ac0200305.png)
+
+Configuramos el Gateway/DNS en el apartado de “Settings”.
+
+![image](https://user-images.githubusercontent.com/87861344/183542732-9b264433-c245-4525-8b2e-f77e31a9d963.png)
+
+Por último, en el servidor configuramos la interfaz poniendo la IP y la subnet mask. 
+
+![image](https://user-images.githubusercontent.com/87861344/183542781-27b2c3a3-aeb8-4d34-b4d7-125281e09612.png)
+
+
+
