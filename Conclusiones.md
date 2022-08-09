@@ -1,3 +1,4 @@
+# Al final de este laboratorio, concluimos:
 1. En esta red doméstica utilizamos ambos tipos, tanto alámbricos cómo inalámbricos, dependiendo la función y el uso que se le daba a cada uno de los dispositivos en la familia Pérez.
 1. El servidor que configuramos fue el encargado de procesar los datos y centralizar el control de la red. 
 1. En esta simulación utilizamos una red de área local (LAN), es decir, conexiones con un rango de alcance local, en este caso, el apartamento de Juanita y su familia.
