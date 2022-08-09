@@ -69,5 +69,14 @@ Ya teniendo el dispositivo listo, se realiza la conexión a la red de internet.
 
 Con esto, todo queda conectado y configurado para conectarse a la red. Para facilitar la conexión simplemente en los dispositivos se activa el DHCP para que genere la dirección IP automática y el dispositivo quede listo para navegar por internet.
 
+![image](https://user-images.githubusercontent.com/87861344/183546412-df603274-1930-4cac-9ba6-815f4bec2cba.png)
+
+Ahora simplemente ingresamos al navegador de cualquier dispositivo y verificamos que todo esté en perfecto estado y funcionando.
+
+![image](https://user-images.githubusercontent.com/87861344/183546457-ce4be9e4-ad70-4c55-95c1-a2826b6c4f60.png)
+
+De esta manera logramos que toda la familia Peréz tenga acceso a la página web de cisco.com y pueda navegar por internet de manera sencilla. Para realizar la conexión de más dispositivos como laptops y celulares extra usamos un access point, quedando la red de la siguiente manera. 
+
+![image](https://user-images.githubusercontent.com/87861344/183546509-d745ee5d-4f85-4f4c-904d-c4a08b3013c9.png)
 
 
