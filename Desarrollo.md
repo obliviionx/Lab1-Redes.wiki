@@ -58,5 +58,15 @@ Por último, en el servidor configuramos la interfaz poniendo la IP y la subnet 
 
 ![image](https://user-images.githubusercontent.com/87861344/183542781-27b2c3a3-aeb8-4d34-b4d7-125281e09612.png)
 
+Finalizando el proceso de conexión y configuración, conectaremos la laptop al router, para esto primero tenemos que agregar el dispositivo WPC300N al portátil, el cual va a permitir que se realice la conexión inalámbrica. 
+
+![image](https://user-images.githubusercontent.com/87861344/183545810-a68a5ff8-9319-4937-be8c-5d6d55fd58cf.png)
+
+Ya teniendo el dispositivo listo, se realiza la conexión a la red de internet.
+
+![image](https://user-images.githubusercontent.com/87861344/183545856-b3013508-e7af-4cd3-a386-164b7b76d502.png) 
+
+Con esto, todo queda conectado y configurado para conectarse a la red. Para facilitar la conexión simplemente en los dispositivos se activa el DHCP para que genere la dirección IP automática y el dispositivo quede listo para navegar por internet.
+
 
 
